@@ -1,16 +1,20 @@
+import  styles  from "./Header.module.css";
+import { clsx } from "clsx";
+
 export const Header = () => {
     return (
-        <div>
-            <div>
-                <img src="./src/assets/icon/logo.png" alt="icon" />
-                PutUp
+        <div className={styles.wrapper}>
+            <div className={styles.logotype}>
+                <img src="./src/assets/icon/logo.png" className={styles.maxh_60} alt="icon" />
             </div>
-            <div>
-                <img src="./src/assets/icon/bell.png" alt="icon" />
+            <div className={clsx(styles.notification, styles.new)}>
+                <img src="./src/assets/icon/bell.png" className={styles.maxh_30} alt="icon" />
             </div>
-            <button>
-                <img src="./src/assets/icon/profile.png" alt="icon" />
-            </button>
+            <div className={styles.profile}>
+                <button >
+                    <img src="./src/assets/icon/profile.png" className={styles.maxh_60} alt="icon" />
+                </button>
+            </div>
         </div>
     );
 };
