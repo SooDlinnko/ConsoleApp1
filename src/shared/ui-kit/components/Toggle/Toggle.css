@@ -1,12 +1,10 @@
-@use 'colors' as *;
-
 .toggle {
   position: relative;
   display: inline-block;
-  width: 52px;
-  height: 28px;
-  border-radius: 20px;
-  background-color: $color-default2;
+  width: 37px;
+  height: 18px;
+  border-radius: 30px;
+  background-color: var(--color-blue);
   transition: background-color 0.3s;
   cursor: pointer;
 }
@@ -25,23 +23,19 @@
   position: absolute;
   top: 50%;
   left: 4px;
-  width: 22px;
-  height: 22px;
+  width: 11px;
+  height: 11px;
   border-radius: 50%;
-  background-color: $color-default1;
+  background-color: var(--color-white);
   transition: transform 0.3s;
   transform: translateY(-50%);
   z-index: 1;
 }
 
 .toggle-input:checked + .toggle-slider {
-  transform: translate(22px, -50%);
+  transform: translate(19px, -50%);
 }
 
-.toggle-input:checked ~ .toggle {
-  background-color: $color-success3;
+.toggle.checked {
+  background-color: var(--color-dark-blue);
 }
-
-
-
- 
