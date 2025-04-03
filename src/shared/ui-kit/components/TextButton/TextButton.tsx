@@ -1,34 +1,44 @@
-/*import React from "react";
-import "./TextButton.css"; 
+import React from "react";
+import styles from "./TextButton.module.css";
+import clsx from "clsx";
 
-interface TextButtonProps {
-  onClick: () => void;
-  children: React.ReactNode;
-  disabled?: boolean;
-  textColor?: string; 
-  textStyle?: React.CSSProperties; 
+interface TextButtonProps
+    extends React.ButtonHTMLAttributes<HTMLButtonElement> {
+    width?: string;
+    height?: string;
+    padding?: string;
+    children: React.ReactNode;
 }
 
 const TextButton: React.FC<TextButtonProps> = ({
-  onClick,
-  children,
-  disabled,
-  textColor,
-  textStyle,
+    width,
+    height,
+    padding = "1px",
+    children,
+    className,
+    disabled,
+    onClick,
+    ...props
 }) => {
-  const buttonClass = `textButton ${disabled ? "disabled" : ""}`;
-
-  return (
-    <button
-      onClick={onClick}
-      className={buttonClass}
-      style={{ color: textColor, ...textStyle }} 
-      disabled={disabled}
-    >
-      {children}
-    </button>
-  );
+    return (
+        <button
+            onClick={onClick}
+            className={clsx(
+                styles.button,
+                { [styles.disabled]: disabled },
+                className,
+            )}
+            style={{
+                width,
+                height,
+                padding,
+            }}
+            disabled={disabled}
+            {...props}
+        >
+            {children}
+        </button>
+    );
 };
 
 export default TextButton;
-*/
