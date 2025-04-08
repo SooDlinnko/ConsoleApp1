@@ -1,8 +1,12 @@
-import "./App.css";
-import { Router } from "./modules/Router/Router";
+import React from "react";
+import StudentListPage from "./pages/studentListPage/StudentListPage";
 
 function App() {
-    return <Router />;
+    return (
+        <div>
+            <StudentListPage />
+        </div>
+    );
 }
 
 export default App;

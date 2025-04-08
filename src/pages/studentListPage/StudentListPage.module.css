@@ -1,0 +1,51 @@
+.page {
+    display: flex;
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+/* пока вместо сайдбара, помогает с отступами и прокруткой */
+.sidebar {
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 410px;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.content {
+    margin-left: 410px;
+    margin-right: 198px;
+    margin-top: 151px;
+    width: calc(100% - 410px - 198px);
+    overflow-y: auto;
+    padding: 0 24px 40px 0;
+    position: relative;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.topBar {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 64px;
+}
+
+.cardContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    margin-top: 64px;
+}
+
+.card {
+    padding: 24px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+    box-sizing: border-box;
+}
