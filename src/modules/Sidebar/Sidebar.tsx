@@ -1,6 +1,8 @@
+import styles from "./Sidebar.module.css";
+
 export const Sidebar = () => {
     return (
-        <div>
+        <div className={styles.leftBar}>
             <button>
                 <img src="./src/assets/icon/calendar.png" alt="icon" />
                 Расписание
@@ -21,7 +23,7 @@ export const Sidebar = () => {
                 <img src="./src/assets/icon/setting.png" alt="icon" />
                 Настройки
             </button>
-            © 2025 PutUp
+            <p>© 2025 PutUp</p>
         </div>
     );
 };
