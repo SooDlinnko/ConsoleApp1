@@ -1,0 +1,40 @@
+* {
+    color: black;
+}
+.ProfileSettings {
+    display: flex;
+}
+.ProfileSettings > :first-child {
+    margin-right: 120px;
+}
+
+.ButtonChange {
+    background: transparent;
+    border: none;
+}
+.ButtonChange img{
+    width: 13px;
+}
+.BlockDescription {
+    background: #EAF3FF;
+    width: 440px;
+    height: 704px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 21px 28px;
+}
+.BlockDescription > * {
+    width: 440px;
+}
+
+.BlockDescription > div:first-of-type {
+    background: #FFFFFF;
+    height: 440px;
+
+    border-radius: 10px;
+}
+.BlockDescription p {
+    text-align: left;
+}
