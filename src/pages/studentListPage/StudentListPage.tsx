@@ -4,7 +4,6 @@ import styles from "./StudentListPage.module.css";
 import { Button } from "../../shared/ui-kit/components/Button/Button";
 import SearchInput from "../../shared/ui-kit/components/Input/SearchInput";
 import SearchIcon from "../../assets/icons/icon-search-loupe.svg";
-import SidebarSvg from "../../assets/navbar.svg";
 
 const students = [
     {
@@ -106,13 +105,7 @@ const StudentListPage: React.FC = () => {
 
     return (
         <div className={styles.layout}>
-            <aside className={styles.sidebar}>
-                <img
-                    src={SidebarSvg}
-                    alt="Sidebar"
-                    className={styles.sidebarImage}
-                />
-            </aside>
+            <aside className={styles.sidebar}></aside>
 
             <section className={styles.content}>
                 <div className={styles.topBar}>

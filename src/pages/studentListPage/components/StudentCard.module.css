@@ -1,23 +1,10 @@
-:root {
-    --card-width: 405px;
-    --card-height: 310px;
-    --card-radius: 15px;
-    --photo-size: 80px;
-    --photo-border: 1px solid var(--color-dark-blue);
-    --photo-margin-left: 18px;
-    --photo-margin-top: 18px;
-    --name-padding: 5px 32px;
-    --text-color: var(--color-dark);
-    --background-color: var(--color-blue);
-}
-
 .card {
     box-sizing: border-box;
-    width: var(--card-width);
-    height: var(--card-height);
+    width: 405px;
+    height: 310px;
     border: 1px solid;
     border-color: var(--color-dark-blue);
-    border-radius: var(--card-radius);
+    border-radius: 15px;
     background-color: var(--color-blue);
     display: flex;
     flex-direction: column;
@@ -32,20 +19,20 @@
 }
 
 .photo {
-    width: var(--photo-size);
-    height: var(--photo-size);
+    width: 80px;
+    height: 80px;
     border-radius: 50%;
-    border: var(--photo-border);
-    margin-left: var(--photo-margin-left);
-    margin-top: var(--photo-margin-top);
+    border: 1px solid var(--color-dark-blue);
+    margin-left: 18px;
+    margin-top: 18px;
     object-fit: cover;
-    max-width: var(--photo-size);
-    max-height: var(--photo-size);
+    max-width: 80px;
+    max-height: 80px;
 }
 
 .nameBlock {
     background-color: var(--color-dark-blue);
-    padding: var(--name-padding);
+    padding: 5px 32px;
     border-radius: 10px;
     margin-left: 15px;
     margin-top: 10px;
@@ -66,7 +53,7 @@
 .details {
     margin-left: 31px;
     font-family: var(--body1);
-    color: var(--text-color);
+    color: var(--color-dark);
 }
 
 .details p {

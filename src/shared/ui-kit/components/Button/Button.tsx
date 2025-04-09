@@ -10,7 +10,7 @@ type ButtonProps = {
     fontFamily?: string;
     children: React.ReactNode;
     variant?: "primary" | "secondary" | "outlinePrimary" | "tertiary";
-    textClassName?: string; // 👈 добавили новое пропс-свойство
+    textClassName?: string;
 } & React.ButtonHTMLAttributes<HTMLButtonElement>;
 
 export const Button: React.FC<ButtonProps> = ({
@@ -18,7 +18,7 @@ export const Button: React.FC<ButtonProps> = ({
     disabled,
     children,
     className,
-    textClassName, // 👈 принимаем здесь
+    textClassName,
     width,
     height,
     padding = "1px",
