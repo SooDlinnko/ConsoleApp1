@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import "./Input.css";
-import IconEyeOpen from "../../../../src/assets/icons/icon-eye-open.svg"; //"/assets/icons/icon-eye-open.svg";
-import IconEyeClosed from "../../../../src/assets/icons/icon-eye-closed.svg";
+import IconEyeOpen from "../../../../assets/icons/icon-eye-open.svg";
+import IconEyeClosed from "../../../../assets/icons/icon-eye-closed.svg";
 
 type InputProps = {
     styleType?: string;
