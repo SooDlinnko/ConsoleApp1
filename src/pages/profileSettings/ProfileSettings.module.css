@@ -22,9 +22,8 @@ button.ButtonChange {
     width: 13px;
     margin-left: 5px;
 }
-.backgroundWhite{
-    /*background: #123412;*/
-    background: red;
+button.backgroundWhite{
+    background: white;
 
 }
 

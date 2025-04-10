@@ -1,7 +1,7 @@
 import styles from "../ProfileSettings.module.css";
 import ButtonChange from "./ButtonChange";
 import {Button} from "../../../shared/ui-kit/components/Button/Button";
-//Как вешать юа кит button
+
 const BlockDescription = () => {
     return (
         <div className={styles.BlockDescription}>
