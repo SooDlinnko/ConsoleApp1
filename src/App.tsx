@@ -1,12 +1,12 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import StudentListPage from "./pages/studentListPage/StudentListPage";
+import StudentProfilePage from "./pages/studentProfilePage/StudentProfilePage";
 
 function App() {
     return (
         <Router>
             <Routes>
-                <Route path="/" element={<StudentListPage />} />
+                <Route path="/" element={<StudentProfilePage />} />
             </Routes>
         </Router>
     );

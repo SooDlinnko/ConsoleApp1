@@ -18,7 +18,7 @@ const students = [
         nextLesson: "28.03.2025",
     },
     {
-        id: 2,
+        id: 3,
         photo: "src/assets/images/student_photo.png",
         name: "Иван",
         surname: "Петров",
@@ -29,7 +29,7 @@ const students = [
         nextLesson: "29.03.2025",
     },
     {
-        id: 2,
+        id: 4,
         photo: "src/assets/images/student_photo.png",
         name: "Иван",
         surname: "Петров",
@@ -40,7 +40,7 @@ const students = [
         nextLesson: "29.03.2025",
     },
     {
-        id: 2,
+        id: 5,
         photo: "src/assets/images/student_photo.png",
         name: "Иван",
         surname: "Петров",
@@ -51,7 +51,7 @@ const students = [
         nextLesson: "29.03.2025",
     },
     {
-        id: 2,
+        id: 6,
         photo: "src/assets/images/student_photo.png",
         name: "Иван",
         surname: "Петров",
@@ -62,7 +62,7 @@ const students = [
         nextLesson: "29.03.2025",
     },
     {
-        id: 2,
+        id: 7,
         photo: "src/assets/images/student_photo.png",
         name: "Иван",
         surname: "Петров",
@@ -73,7 +73,7 @@ const students = [
         nextLesson: "29.03.2025",
     },
     {
-        id: 2,
+        id: 8,
         photo: "src/assets/images/student_photo.png",
         name: "Иван",
         surname: "Петров",
@@ -84,7 +84,7 @@ const students = [
         nextLesson: "29.03.2025",
     },
     {
-        id: 2,
+        id: 9,
         photo: "src/assets/images/student_photo.png",
         name: "Иван",
         surname: "Петров",
