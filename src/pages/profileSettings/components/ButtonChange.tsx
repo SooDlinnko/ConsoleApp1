@@ -1,5 +1,8 @@
+
 import styles from "../ProfileSettings.module.css";
-const ButtonChange = () => {
+
+const userData = {}
+const ButtonChange = (className) => {
     return (
         <button className={styles.ButtonChange}>
             Редактировать

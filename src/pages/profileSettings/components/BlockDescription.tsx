@@ -1,11 +1,12 @@
 import styles from "../ProfileSettings.module.css";
 import ButtonChange from "./ButtonChange";
+import {Button} from "../../../shared/ui-kit/components/Button/Button";
 //Как вешать юа кит button
 const BlockDescription = () => {
     return (
         <div className={styles.BlockDescription}>
             <div>
-                <ButtonChange />
+                <ButtonChange className={styles.backgroundWhite}/>
             </div>
             <p>Роль: преподаватель</p>
             <ButtonChange />
@@ -14,7 +15,9 @@ const BlockDescription = () => {
                 Эксперт по обучению английскому произношению
             </p>
 
-            <button>Сохранить</button>
+            <Button >Сохранить</Button>
+
+
         </div>
     );
 };

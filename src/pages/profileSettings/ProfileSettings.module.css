@@ -8,13 +8,26 @@
     margin-right: 120px;
 }
 
-.ButtonChange {
+button.ButtonChange {
     background: transparent;
     border: none;
+    width: 122px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
 }
 .ButtonChange img{
     width: 13px;
+    margin-left: 5px;
 }
+.backgroundWhite{
+    /*background: #123412;*/
+    background: red;
+
+}
+
 .BlockDescription {
     background: #EAF3FF;
     width: 440px;
@@ -26,15 +39,23 @@
     padding: 21px 28px;
 }
 .BlockDescription > * {
-    width: 440px;
+    width: inherit;
 }
 
 .BlockDescription > div:first-of-type {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
     background: #FFFFFF;
     height: 440px;
-
     border-radius: 10px;
+
 }
+
+.BlockDescription > button:first-of-type {
+    align-self: flex-end;
+}
+
 .BlockDescription p {
     text-align: left;
 }
