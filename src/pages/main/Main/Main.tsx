@@ -1,3 +1,3 @@
-export const Main: React.FC = () => {
+export const Main = () => {
     return <div>Главная страница</div>;
 };
