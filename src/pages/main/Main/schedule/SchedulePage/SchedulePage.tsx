@@ -65,16 +65,6 @@ export const SchedulePage: React.FC = () => {
                 </div>
 
                 <div className={styles.sidebar}>
-                    <div className={styles.vocab}>
-                        <h2>Словарь</h2>
-
-                        <input value="Animals" className={styles.input} />
-
-                        <textarea
-                            value="Pig, Mouse, Horse, Elep..."
-                            className={styles.input}
-                        />
-                    </div>
                     <div className={styles.progressBox}>
                         <p>Уроков в месяц осталось</p>
                         <div className={styles.progressBar}>
