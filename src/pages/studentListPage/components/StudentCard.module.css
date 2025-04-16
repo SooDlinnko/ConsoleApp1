@@ -5,10 +5,11 @@
     border: 1px solid;
     border-color: var(--color-dark-blue);
     border-radius: 15px;
-    background-color: var(--color-blue);
+    background-color: rgba(109, 131, 243, 0.1);
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
+    cursor: pointer;
 }
 
 .photoWrapper {
@@ -88,4 +89,7 @@
 .details .levelValue,
 .details .nextLessonValue {
     text-align: right;
+}
+.card:hover {
+    border-width: 3px;
 }

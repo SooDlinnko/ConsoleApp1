@@ -16,7 +16,7 @@ button:focus {
     margin-bottom: 42px;
 }
 .leftBar {
-    color: #6D83F3;
+    color: #6d83f3;
     background: #e8f1fe;
     display: flex;
     flex-direction: column;
@@ -29,7 +29,7 @@ button:focus {
     top: 88px;
 }
 
-.leftBar img{
+.leftBar img {
     width: 40px;
     height: 40px;
     margin-right: 17px;
@@ -43,8 +43,6 @@ button:focus {
     font-size: 14px;
 }
 
-.leftBar > *:first-child
-{
+.leftBar > *:first-child {
     margin-top: 12px;
 }
-

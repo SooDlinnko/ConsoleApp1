@@ -4,6 +4,7 @@ import styles from "./StudentListPage.module.css";
 import { Button } from "../../shared/ui-kit/components/Button/Button";
 import SearchInput from "../../shared/ui-kit/components/Input/SearchInput";
 import SearchIcon from "../../assets/icons/icon-search-loupe.svg";
+import Modal from "./components/Modal";
 
 const students = [
     {
@@ -98,29 +99,43 @@ const students = [
 
 const StudentListPage: React.FC = () => {
     const [searchText, setSearchText] = useState("");
+    const [isModalOpen, setIsModalOpen] = useState(false);
 
     const handleSearchChange = (event: React.ChangeEvent<HTMLInputElement>) => {
         setSearchText(event.target.value);
     };
 
+    const handleOpenModal = () => {
+        setIsModalOpen(true);
+    };
+
+    const handleCloseModal = () => {
+        setIsModalOpen(false);
+    };
     return (
         <div className={styles.layout}>
             <aside className={styles.sidebar}></aside>
 
             <section className={styles.content}>
                 <div className={styles.topBar}>
-                    <SearchInput
-                        width="1118px"
+                    <div style={{ flex: 1, marginRight: "24px" }}>
+                        <SearchInput
+                            height="60px"
+                            borderColor="#6d83f3"
+                            textStyle="body1"
+                            icon={<img src={SearchIcon} alt="Поиск" />}
+                            iconOffsetRight="20px"
+                            placeholder="Найти студента"
+                            value={searchText}
+                            onChange={handleSearchChange}
+                        />
+                    </div>
+                    <Button
+                        width="170px"
                         height="60px"
-                        borderColor="#6d83f3"
-                        textStyle="body1"
-                        icon={<img src={SearchIcon} alt="Поиск" />}
-                        iconOffsetRight="20px"
-                        placeholder="Найти студента"
-                        value={searchText}
-                        onChange={handleSearchChange}
-                    />
-                    <Button width="170px" height="60px" textClassName="title1">
+                        textClassName="title1"
+                        onClick={handleOpenModal}
+                    >
                         + Студент
                     </Button>
                 </div>
@@ -131,6 +146,9 @@ const StudentListPage: React.FC = () => {
                     ))}
                 </div>
             </section>
+
+            {/* Модальное окно */}
+            <Modal isOpen={isModalOpen} onClose={handleCloseModal} />
         </div>
     );
 };
