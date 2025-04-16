@@ -1,5 +1,5 @@
 import React from "react";
-import styles from "./SchedulePage/SchedulePage.module.css";
+import styles from "./SchedulePage.module.css";
 
 export const SchedulePage: React.FC = () => {
     return (

@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Main } from "../../pages/main/Main/Main";
 import { Layout } from "../Layout/Layout";
-import { SchedulePage } from "../../pages/main/Main/schedule/SchedulePage";
+import { SchedulePage } from "../../pages/main/Main/schedule/SchedulePage/SchedulePage";
 
 export const Router = () => {
     return (
