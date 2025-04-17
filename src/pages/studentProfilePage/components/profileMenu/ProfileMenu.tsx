@@ -4,8 +4,8 @@ import SearchInput from "../../../../shared/ui-kit/components/Input/SearchInput"
 import SectionButton from "../../../../shared/ui-kit/components/SectionButton/SectionButton";
 import SearchIcon from "../../../../assets/icons/icon-search-loupe.svg";
 import ChevronDownIcon from "../../../../assets/icons/icon-chevron-down.svg";
-import HomeworkDoneIcon from "../profileMenu/icon-homework-done.svg";
-import HomeworkNotDoneIcon from "../profileMenu/icon-homework-notdone.svg";
+import HomeworkDoneIcon from "../../../../assets/icons/icon-homework-done.svg";
+import HomeworkNotDoneIcon from "../../../../assets/icons/icon-homework-notdone.svg";
 
 const ProfileMenu = () => {
     const [selectedSection, setSelectedSection] = useState("Уроки");

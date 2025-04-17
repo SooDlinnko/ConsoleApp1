@@ -1,6 +1,6 @@
 import React from "react";
 import styles from "./StudentProfileCard.module.css";
-import addPhotoIcon from "../components/icon-add-plus.svg";
+import addPhotoIcon from "../../../assets/icons/icon-add-plus.svg";
 
 interface StudentProfileCardProps {
     name: string;

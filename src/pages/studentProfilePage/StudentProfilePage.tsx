@@ -5,9 +5,8 @@ import "./StudentProfilePage.css";
 
 const StudentProfilePage: React.FC = () => {
     return (
-        <div className="page">
+        <div className="page" style={{ position: "relative" }}>
             <main className="content">
-                {/* <div className="student-profile-card"> */}
                 <StudentProfileCard
                     name="Вася Васьков"
                     gender="Женский"
@@ -17,9 +16,55 @@ const StudentProfilePage: React.FC = () => {
                     level="A2"
                     photoUrl="src/assets/images/add-photo.svg"
                 />
-                {/* </div> */}
                 <ProfileMenu />
             </main>
+            <div
+                style={{
+                    position: "absolute",
+                    top: 166,
+                    left: 1417,
+                    fontSize: 30,
+                    fontWeight: 300,
+                    color: "000",
+                }}
+            >
+                Статистика
+                <img
+                    src="src\assets\images\image-student-statistics.svg"
+                    alt="статистика"
+                />
+            </div>
+            <div
+                style={{
+                    position: "absolute",
+                    top: 465,
+                    left: 1417,
+                    fontSize: 30,
+                    fontWeight: 300,
+                    color: "000",
+                }}
+            >
+                Занятия
+                <img
+                    src="src\assets\images\image-helded-classes.svg"
+                    alt="статистика"
+                />
+            </div>
+            <div
+                style={{
+                    width: "300px",
+                    position: "absolute",
+                    top: 587,
+                    left: 1417,
+                    fontSize: 24,
+                    fontWeight: 300,
+                    color: "#000",
+                }}
+            >
+                Дата ближайшего занятия:
+                <br />
+                02.02.2025 16:05
+            </div>
         </div>
     );
 };
