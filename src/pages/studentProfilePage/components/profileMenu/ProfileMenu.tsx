@@ -59,13 +59,13 @@ const ProfileMenu = () => {
                 />
             </div>
 
-            <div className={styles["profileMenu"]}>
+            <div className={styles.profileMenu}>
                 {selectedSection === "Словарь" ? (
-                    <div className={styles["dictionarySection"]}>
-                        <button className={styles["dictionaryButton"]}>
+                    <div className={styles.dictionarySection}>
+                        <button className={styles.dictionaryButton}>
                             Добавить словарь ученику
                         </button>
-                        <button className={styles["dictionaryButton"]}>
+                        <button className={styles.dictionaryButton}>
                             Просмотреть словари студента
                         </button>
                     </div>
@@ -134,7 +134,7 @@ const ProfileMenu = () => {
                         </div>
 
                         <div
-                            className={styles["expandIcon"]}
+                            className={styles.expandIcon}
                             onClick={toggleExpand}
                         >
                             <img
