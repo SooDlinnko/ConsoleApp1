@@ -1,5 +1,6 @@
 import React from "react";
 import styles from "./StudentProfileCard.module.css";
+import addPhotoIcon from "../components/icon-add-plus.svg";
 
 interface StudentProfileCardProps {
     name: string;
@@ -18,17 +19,17 @@ const StudentProfileCard: React.FC<StudentProfileCardProps> = ({
     email,
     phone,
     level,
-    photoUrl = "src/assets/images/add-photo.svg",
+    photoUrl = addPhotoIcon,
 }) => {
     return (
         <div className={styles.profileCard}>
             <div className={styles.photoWrapper}>
                 <div className={styles.photoBox}>
-                    <img
-                        src={photoUrl}
+                    {/* <img
+                        src={addPhotoIcon}
                         alt="Фото студента"
                         className={styles.profilePhoto}
-                    />
+                    /> */}
                 </div>
             </div>
             <div className={styles.details}>

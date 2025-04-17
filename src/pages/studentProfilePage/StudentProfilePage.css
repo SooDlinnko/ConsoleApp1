@@ -14,16 +14,6 @@
     margin-left: 326px;
 }
 
-.sidebar {
-    height: 100%;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 410px;
-    z-index: 10;
-    pointer-events: none;
-}
-
 .statistics-content {
     flex-direction: column;
 }

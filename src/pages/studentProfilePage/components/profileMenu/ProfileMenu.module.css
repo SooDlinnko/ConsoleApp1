@@ -1,11 +1,11 @@
 .profile-menu {
     background-color: #c7dfff;
-
+    height: 407px;
     transition: height 0.3s ease;
-    overflow: hidden;
+    overflow-y: auto;
     border-radius: 10px;
     position: relative;
-    padding: 0 79px;
+    padding: 0 70px;
     padding-bottom: 50px;
 }
 
@@ -27,7 +27,6 @@ input[type="text"] {
 
 .lessons {
     margin-top: 20px;
-    overflow-y: auto;
     transition: max-height 0.3s ease;
 }
 
@@ -38,7 +37,7 @@ input[type="text"] {
 }
 
 .textBlock {
-    background-color: white;
+    background-color: var(--color-white);
     width: 707px;
     height: 50px;
     padding-left: 10px;
@@ -46,8 +45,14 @@ input[type="text"] {
     align-items: center;
     border-radius: 5px;
     font-family: var(--body1);
+    padding-right: 30px;
+    position: relative;
 }
 
+.homeworkIcon {
+    position: absolute;
+    right: 0;
+}
 .date {
     margin-left: 15px;
     font-size: 14px;
@@ -61,7 +66,6 @@ input[type="text"] {
 
 .expand-icon {
     position: absolute;
-
     margin-bottom: 25px;
     left: 50%;
     transform: translateX(-50%);
@@ -74,4 +78,37 @@ input[type="text"] {
 
 .rotated {
     transform: rotate(180deg);
+}
+
+.dictionary-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    height: 100%;
+}
+
+.dictionary-button {
+    width: 350px;
+    height: 70px;
+    border-radius: 10px;
+    background-color: var(--color-white);
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    line-height: 28px;
+    transition:
+        border 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.dictionary-button:hover {
+    border: 1px solid var(--color-dark-blue);
+}
+
+.dictionary-button:active {
+    background-color: #f1f1f1;
+    border: 1px solid #f1f1f1;
 }
