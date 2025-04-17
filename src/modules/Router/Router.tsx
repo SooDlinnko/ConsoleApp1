@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Main } from "../../pages/main/Main/Main";
 import { Layout } from "../Layout/Layout";
+import { SchedulePage } from "../../pages/main/Main/schedule/SchedulePage/SchedulePage";
 import StudentListPage from "../../pages/studentListPage/StudentListPage";
 
 export const Router = () => {
@@ -9,6 +10,7 @@ export const Router = () => {
             <Routes>
                 <Route path="/" element={<Layout />}>
                     <Route path="/" element={<Main />} />
+                    <Route path="/schedule" element={<SchedulePage />} />
                     <Route
                         path="/student-list-page"
                         element={<StudentListPage />}

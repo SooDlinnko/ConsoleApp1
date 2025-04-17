@@ -21,12 +21,9 @@ button:focus {
     display: flex;
     flex-direction: column;
     align-items: center;
-    height: calc(100vh - 88px);
     width: 200px;
-    position: absolute;
-    z-index: 10;
+    position: sticky;
     left: 0;
-    top: 88px;
 }
 
 .leftBar img {
