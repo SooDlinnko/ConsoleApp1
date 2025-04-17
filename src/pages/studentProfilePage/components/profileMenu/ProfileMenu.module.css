@@ -1,4 +1,4 @@
-.profile-menu {
+.profileMenu {
     background-color: #c7dfff;
     height: 407px;
     transition: height 0.3s ease;
@@ -64,7 +64,7 @@ input[type="text"] {
     background-color: transparent;
 }
 
-.expand-icon {
+.expandIcon {
     position: absolute;
     margin-bottom: 25px;
     left: 50%;
@@ -80,7 +80,7 @@ input[type="text"] {
     transform: rotate(180deg);
 }
 
-.dictionary-section {
+.dictionarySection {
     display: flex;
     flex-direction: row;
     justify-content: center;
@@ -89,7 +89,7 @@ input[type="text"] {
     height: 100%;
 }
 
-.dictionary-button {
+.dictionaryButton {
     width: 350px;
     height: 70px;
     border-radius: 10px;
@@ -104,11 +104,11 @@ input[type="text"] {
         background-color 0.3s ease;
 }
 
-.dictionary-button:hover {
+.dictionaryButton:hover {
     border: 1px solid var(--color-dark-blue);
 }
 
-.dictionary-button:active {
+.dictionaryButton:active {
     background-color: #f1f1f1;
     border: 1px solid #f1f1f1;
 }
