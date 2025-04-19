@@ -1,0 +1,24 @@
+.notification {
+    padding: 0 5px 5px 0;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.text {
+    text-align: left;
+    color: black;
+    margin-bottom: 4px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9em;
+}
+
+.name {
+    color: #6d83f3;
+}
+
+.date {
+    color: #6d83f3;
+}

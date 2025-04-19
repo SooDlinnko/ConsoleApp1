@@ -57,10 +57,49 @@ button:focus {
     height: 10px;
     border-radius: 50%;
     position: relative;
-    left: -5px;
-    top: -10px;
-    margin: -5px;
+    left: 40px;
+    top: -30px;
+    margin: -8px;
 }
 .profile {
     margin-right: 107px;
 }
+
+.notificationWrapper {
+    position: relative;
+}
+
+.popup {
+    position: absolute;
+    top: 75px;
+    right: -167px;
+    background: white;
+    border-radius: 10px;
+    width: 290px;
+    height: 320px;
+    padding: 12px;
+    z-index: 1000;
+}
+
+.title {
+    font-size: 20px;
+    margin-top: 9px;
+    margin-bottom: 8px;
+    color: black ;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: black ;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.list {
+    max-height: 200px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #6d83f3 #EAF3FF;
+}
+
+
