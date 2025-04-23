@@ -15,8 +15,10 @@
 .photoWrapper {
     display: flex;
     align-items: center;
-    position: relative;
-    margin-bottom: 26px;
+    gap: 1px;
+    padding: 0 0 26px 0;
+    flex-wrap: wrap;
+    box-sizing: border-box;
 }
 
 .photo {
