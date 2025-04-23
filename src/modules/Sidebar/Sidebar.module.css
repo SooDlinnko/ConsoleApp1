@@ -24,7 +24,6 @@ button:focus {
     width: 200px;
     position: sticky;
     left: 0;
-    z-index: 10;
 }
 
 .leftBar img {
