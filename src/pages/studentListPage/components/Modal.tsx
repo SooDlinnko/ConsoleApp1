@@ -22,7 +22,7 @@ const Modal: React.FC<ModalProps> = ({ isOpen, onClose }) => {
     };
 
     const handleSend = () => {
-        console.log("Отправка email:", email);
+        handleClose();
     };
 
     return (
