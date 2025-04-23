@@ -20,9 +20,10 @@ const StudentProfilePage: React.FC = () => {
             </main>
             <div
                 style={{
+                    width: "300px",
                     position: "absolute",
-                    top: 166,
-                    left: 1417,
+                    top: 70,
+                    left: 1217,
                     fontSize: 30,
                     fontWeight: 300,
                     color: "000",
@@ -32,13 +33,15 @@ const StudentProfilePage: React.FC = () => {
                 <img
                     src="src\assets\images\image-student-statistics.svg"
                     alt="статистика"
+                    style={{ marginTop: "10px" }}
                 />
             </div>
             <div
                 style={{
+                    width: "300px",
                     position: "absolute",
-                    top: 465,
-                    left: 1417,
+                    top: 377,
+                    left: 1217,
                     fontSize: 30,
                     fontWeight: 300,
                     color: "000",
@@ -47,15 +50,15 @@ const StudentProfilePage: React.FC = () => {
                 Занятия
                 <img
                     src="src\assets\images\image-helded-classes.svg"
-                    alt="статистика"
+                    alt="посещения"
                 />
             </div>
             <div
                 style={{
                     width: "300px",
                     position: "absolute",
-                    top: 587,
-                    left: 1417,
+                    top: 499,
+                    left: 1217,
                     fontSize: 24,
                     fontWeight: 300,
                     color: "#000",
