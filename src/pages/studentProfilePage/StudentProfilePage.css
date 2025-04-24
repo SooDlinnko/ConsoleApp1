@@ -1,0 +1,19 @@
+.content {
+    flex-direction: column;
+    margin-left: 126px;
+    padding-top: 76px;
+    padding-bottom: 55px;
+    position: relative;
+}
+
+.student-profile-card {
+    margin-bottom: 55px;
+}
+
+.profile-menu {
+    margin-left: 326px;
+}
+
+.statistics-content {
+    flex-direction: column;
+}
