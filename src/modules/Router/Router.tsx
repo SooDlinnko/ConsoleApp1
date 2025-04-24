@@ -3,6 +3,7 @@ import { Main } from "../../pages/main/Main/Main";
 import { Layout } from "../Layout/Layout";
 import { SchedulePage } from "../../pages/main/Main/schedule/SchedulePage/SchedulePage";
 import StudentListPage from "../../pages/studentListPage/StudentListPage";
+import EditLessonsTeacherPage from "../../pages/editLessonsTeacherPage/EditLessonsTeacherPage";
 
 export const Router = () => {
     return (
@@ -14,6 +15,10 @@ export const Router = () => {
                     <Route
                         path="/student-list-page"
                         element={<StudentListPage />}
+                    />
+                    <Route
+                        path="/editing-lessons-teacher-page"
+                        element={<EditLessonsTeacherPage />}
                     />
                 </Route>
             </Routes>

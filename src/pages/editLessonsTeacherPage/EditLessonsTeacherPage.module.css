@@ -1,0 +1,62 @@
+.page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.topBar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 1456px;
+    margin: 0 auto 40px auto;
+    gap: 40px;
+    box-sizing: border-box;
+}
+
+.topBar button {
+    border: none;
+    color: var(--color-white);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.highlightedButton {
+    background-color: #84b9ff;
+    color: white;
+    border: none;
+    width: 160px;
+    height: 64px;
+    font-family: var(--title2);
+    font-size: 20px;
+    padding: 12px 45px;
+}
+
+.createLessonButton {
+    padding: 12px 25px;
+    background-color: #fe8739;
+    color: #ffffff;
+    font-size: 20px;
+    font-family: var(--title2);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 300px;
+    margin: 0 auto 36px auto;
+    transition: background-color 0.3s;
+    display: block;
+}
+
+.lessonCardsContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 78px 64px;
+    width: 100%;
+    max-width: 1456px;
+    margin: 40px auto 0 auto;
+    box-sizing: border-box;
+    padding: 0 64px;
+}

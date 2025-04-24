@@ -6,6 +6,7 @@ type SearchInputProps = {
     width?: string;
     height?: string;
     borderColor?: string;
+    backgroundColor?: string;
     textStyle?: string;
     placeholder?: string;
     value?: string;
@@ -18,6 +19,7 @@ const SearchInput: React.FC<SearchInputProps> = ({
     width = "100%",
     height = "48px",
     borderColor = "#ffffff",
+    backgroundColor = "#ffffff",
     textStyle = "body1",
     placeholder = "Поиск...",
     value = "",
@@ -36,7 +38,7 @@ const SearchInput: React.FC<SearchInputProps> = ({
                     fontSize: `var(--${textStyle}-font-size)`,
                     lineHeight: `var(--${textStyle}-line-height)`,
                     fontFamily: `var(--font-family-text)`,
-                    backgroundColor: "#ffffff",
+                    backgroundColor: backgroundColor,
                     borderColor: borderColor,
                 }}
                 type="text"

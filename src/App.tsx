@@ -1,8 +1,21 @@
+// import "./App.css";
+// import { Router } from "./modules/Router/Router";
+
+// function App() {
+//     return <Router />;
+// }
+
+// export default App;
+
 import "./App.css";
-import { Router } from "./modules/Router/Router";
+import EditLessonsTeacherPage from "./pages/editLessonsTeacherPage/EditLessonsTeacherPage";
 
 function App() {
-    return <Router />;
+    return (
+        <div>
+            <EditLessonsTeacherPage />
+        </div>
+    );
 }
 
 export default App;
