@@ -20,7 +20,12 @@ const ChatListItem: React.FC<Props> = ({ chat, active, onClick }) => (
                 <span className={styles.date}>{chat.date}</span>
             </div>
             <div className={styles.bottom}>
-                <span className={styles.lastMessage}>{chat.lastMessage}</span>
+                <span className={styles.lastMessage}>
+                    {chat.lastMessage.length > 20
+                        ? chat.lastMessage.slice(0, 20) + "…"
+                        : chat.lastMessage}
+                </span>
+
                 {chat.unreadCount != null && (
                     <span className={styles.unread}>{chat.unreadCount}</span>
                 )}
