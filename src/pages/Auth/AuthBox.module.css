@@ -1,0 +1,191 @@
+.authContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #EAF3FF;
+    overflow-x: hidden; 
+    align-items: center;
+  }
+  .authWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  .authBox {
+    background-color: #ffffff;
+    padding: 20px 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.6s ease;
+  }
+  
+  .slideLeft {
+    animation: slideLeft 0.6s forwards;
+  }
+  
+  /* @keyframes slideLeft {
+    from {
+      transform: translateX(10%);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0%);
+      opacity: 1;
+    }
+  } */
+  
+  .authTitle {
+    font-size: 30px;
+    margin-bottom: 10px;
+    margin-top:  10px;
+    line-height: 50px;
+    font-weight: 400;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .authButtons button {
+    padding: 10px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: #6D83F3;
+    color: white;
+    font-weight: 400;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .authButtons button:hover {
+    background-color: #4056b5;
+  }
+  
+  .authLink {
+    background: none;
+    border: none;
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #546def;;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .authLink:hover {
+    text-decoration: underline;
+  }
+
+  .authError {
+    color: red;
+    margin-bottom: 10px;
+    font-size: 14px;
+  }
+  
+  .authButtons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .authText {
+    font-size: 14px;
+    margin-top: 10px;
+    font-weight: 400;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .roleSelection {
+    margin-bottom: 20px;
+  }
+
+  .roleTitle {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 400;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .roleButtons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .roleButton {
+    flex: 1;
+    height: 50px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #546def;
+    background-color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .roleButton.active,
+  .roleButton:hover {
+    background-color: #6D83F3;
+    color: #fff;
+  }
+  
+  .roleIcon {
+    margin-right: 5px;
+  }
+
+  .footerNote {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: #888;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .logoWrapper {
+    display: flex;
+    padding-right: 260px; 
+  }
+  
+  .logo {
+    width: 160px;
+    height: auto;
+    margin-bottom: 20px;
+  }
+  
+  .passwordFieldWrapper {
+    position: relative;
+    width: 100%;
+  }
+  
+  .eyeIcon {
+    position: absolute;
+    right: 18px;
+    top: 55%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 2;
+  }
+  
+  .successMessage {
+  color: #4CAF50;
+  margin: 15px 0;
+  padding: 10px;
+  background-color: #e8f5e9;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+

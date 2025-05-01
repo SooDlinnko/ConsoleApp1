@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  text-align: center;
+}
+
+main {
+  margin-top: 90px;
+  padding: 20px;
+  min-height: calc(100vh - 90px);
+}
+.options-list {
+  margin-top: 15px;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 6px;
+}
+
+.blank-id {
+  font-weight: bold;
+  margin-right: 8px;
+  color: #2980b9;
+}
+
+.options {
+  color: #27ae60;
+}
+
+.eye-toggle {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+}
