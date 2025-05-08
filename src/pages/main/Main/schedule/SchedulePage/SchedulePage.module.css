@@ -76,7 +76,7 @@
 .row {
     display: grid;
     grid-template-columns: 60px repeat(7, 1fr);
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #c8c8c8;
 }
 
 .time {
@@ -87,7 +87,7 @@
 }
 
 .cell {
-    border-left: 1px solid #eee;
+    border-left: 1px solid #c8c8c8;
     position: relative;
 }
 
@@ -155,11 +155,11 @@
 .rowMonth {
     display: grid;
     grid-template-columns: 60px repeat(7, 1fr);
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #c8c8c8;
 }
 
 .cellMonth {
-    border-left: 1px solid #eee;
+    border-left: 1px solid #c8c8c8;
     position: relative;
     aspect-ratio: 1 / 1;
     padding: 6px;

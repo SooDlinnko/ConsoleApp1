@@ -138,7 +138,6 @@ export const SchedulePage: React.FC = () => {
                                                             </div>
                                                         )}
 
-                                                        {/* Пример события */}
                                                         {day === 10 && (
                                                             <div
                                                                 className={`${styles.event} ${styles.blue}`}
