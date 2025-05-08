@@ -28,13 +28,15 @@ const SidebarChat: React.FC<Props> = ({
     return (
         <div className={styles.sidebar}>
             <div className={styles.search}>
-                <input
-                    type="text"
-                    placeholder="Поиск"
-                    value={searchTerm}
-                    onChange={(e) => setSearchTerm(e.target.value)}
-                />
-                <img src="./src/assets/icon/search.png" alt="Поиск" />
+                <label>
+                    <input
+                        type="text"
+                        placeholder="Поиск"
+                        value={searchTerm}
+                        onChange={(e) => setSearchTerm(e.target.value)}
+                    />
+                    <img src="./src/assets/icon/search.png" alt="Поиск" />
+                </label>
             </div>
             <ChatList
                 chats={filteredChats}
