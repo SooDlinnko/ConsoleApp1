@@ -1,6 +1,6 @@
 .card {
     box-sizing: border-box;
-    width: 405px;
+    width: 400px;
     height: 310px;
     border: 1px solid;
     border-color: var(--color-dark-blue);

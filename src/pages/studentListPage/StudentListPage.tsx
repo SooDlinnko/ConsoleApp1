@@ -115,29 +115,30 @@ const StudentListPage: React.FC = () => {
     return (
         <div className={styles.layout}>
             <aside className={styles.sidebar}></aside>
-            <div className={styles.topBar}>
-                <div style={{ flex: 1, marginRight: "24px" }}>
-                    <SearchInput
-                        height="60px"
-                        borderColor="#6d83f3"
-                        textStyle="body1"
-                        icon={<img src={SearchIcon} alt="Поиск" />}
-                        iconOffsetRight="20px"
-                        placeholder="Найти студента"
-                        value={searchText}
-                        onChange={handleSearchChange}
-                    />
-                </div>
-                <Button
-                    width="170px"
-                    height="60px"
-                    textClassName="title1"
-                    onClick={handleOpenModal}
-                >
-                    + Студент
-                </Button>
-            </div>
+
             <section className={styles.content}>
+                <div className={styles.topBar}>
+                    <div style={{ flex: 1, marginRight: "24px" }}>
+                        <SearchInput
+                            height="60px"
+                            borderColor="#6d83f3"
+                            textStyle="body1"
+                            icon={<img src={SearchIcon} alt="Поиск" />}
+                            iconOffsetRight="20px"
+                            placeholder="Найти студента"
+                            value={searchText}
+                            onChange={handleSearchChange}
+                        />
+                    </div>
+                    <Button
+                        width="170px"
+                        height="60px"
+                        textClassName="title1"
+                        onClick={handleOpenModal}
+                    >
+                        + Студент
+                    </Button>
+                </div>
                 <div className={styles.cardContainer}>
                     {students.map((student) => (
                         <StudentCard key={student.id} {...student} />
