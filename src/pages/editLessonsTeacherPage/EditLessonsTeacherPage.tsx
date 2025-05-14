@@ -162,7 +162,6 @@ const EditLessonsTeacherPage: React.FC = () => {
 
     return (
         <div className={styles.page}>
-            {/* Топ-бар с элементами */}
             <div className={styles.topBar}>
                 <div className={styles.searchInput}>
                     <div style={{ flex: 1, marginRight: "24px" }}>
@@ -185,7 +184,6 @@ const EditLessonsTeacherPage: React.FC = () => {
                     variant="outlinePrimary"
                     width="180px"
                     height="64px"
-                    padding="16px"
                     fontSize="20px"
                     fontFamily="var(--title2)"
                     className={styles.selectInput}
@@ -196,7 +194,7 @@ const EditLessonsTeacherPage: React.FC = () => {
                     variant="outlinePrimary"
                     width="180px"
                     height="64px"
-                    padding="16px"
+                    padding="0px"
                     fontSize="20px"
                     fontFamily="var(--title2)"
                     className={styles.selectInput}
