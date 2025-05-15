@@ -4,11 +4,19 @@ import { Sidebar } from "../Sidebar/Sidebar";
 
 export const Layout = () => {
     return (
-        <div>
+        <div
+            style={{
+                display: "flex",
+                flexDirection: "column",
+                height: "100vh",
+            }}
+        >
             <Header />
-            <Sidebar />
-            <div>
-                <Outlet />
+            <div style={{ display: "flex", flex: 1 }}>
+                <Sidebar />
+                <div style={{ flex: 1 }}>
+                    <Outlet />
+                </div>
             </div>
         </div>
     );

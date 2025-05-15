@@ -6,8 +6,11 @@ type ButtonProps = {
     width?: string;
     height?: string;
     padding?: string;
+    fontSize?: string;
+    fontFamily?: string;
     children: React.ReactNode;
     variant?: "primary" | "secondary" | "outlinePrimary" | "tertiary";
+    textClassName?: string;
 } & React.ButtonHTMLAttributes<HTMLButtonElement>;
 
 export const Button: React.FC<ButtonProps> = ({
@@ -15,9 +18,12 @@ export const Button: React.FC<ButtonProps> = ({
     disabled,
     children,
     className,
+    textClassName,
     width,
     height,
     padding = "1px",
+    fontSize,
+    fontFamily,
     ...props
 }) => {
     return (
@@ -33,12 +39,14 @@ export const Button: React.FC<ButtonProps> = ({
                     "--button-width": width,
                     "--button-height": height,
                     "--button-padding": padding,
+                    fontSize,
+                    fontFamily,
                 } as React.CSSProperties
             }
             disabled={disabled}
             {...props}
         >
-            {children}
+            <span className={textClassName}>{children}</span>
         </button>
     );
 };

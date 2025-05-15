@@ -1,0 +1,86 @@
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal {
+    background: var(--color-white);
+    width: 624px;
+    height: 368;
+    border-radius: 15px;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.modalHeader {
+    position: relative;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.modalHeader h2 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--color-dark-blue);
+    margin: 0;
+}
+
+.modalClose {
+    position: absolute;
+    top: -10px;
+    right: 0;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.modalContent {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+}
+
+.inputContainer {
+    width: 100%;
+    max-width: 524px;
+    height: 48px;
+}
+
+.modalButton {
+    width: 164px;
+    height: 57px;
+    background-color: var(--color-dark-blue);
+    color: var(--color-white);
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.modalButton:hover {
+    background-color: #5d71d6;
+}
+
+.modalButton:active {
+    background-image: url("../../assets/icons/icon-sended.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+}

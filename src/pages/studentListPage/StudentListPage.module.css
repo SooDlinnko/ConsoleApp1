@@ -1,0 +1,44 @@
+.page {
+    display: flex;
+    height: 100vh;
+}
+
+.content {
+    margin-left: 210px;
+    height: calc(100vh - 151px);
+    padding: 0 24px 40px 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* .photoWrapper {
+    gap: 1px;
+    padding: 0 0 26px 0;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+} */
+
+.topBar {
+    display: flex;
+    margin-top: 63px;
+    margin-left: 210px;
+    max-width: 1312px;
+    box-sizing: border-box;
+}
+.cardContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    margin-top: 64px;
+    max-width: 1312px;
+    padding-bottom: 138px;
+}
+
+.card {
+    padding: 24px;
+    background-color: var(--color-white);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+    box-sizing: border-box;
+}
