@@ -1,8 +1,10 @@
-* {
-    color: black;
-}
+
 .ProfileSettings {
     display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
 }
 .ProfileSettings > :first-child {
     margin-right: 120px;
@@ -17,6 +19,8 @@ button.ButtonChange {
     align-items: center;
     justify-content: center;
     border-radius: 10px;
+    margin-right: 10px;
+    cursor: pointer;
 }
 .ButtonChange img{
     width: 13px;
@@ -57,4 +61,22 @@ button.backgroundWhite{
 
 .BlockDescription p {
     text-align: left;
+}
+.BlockDescription p:first-of-type {
+    font-size: 24px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+.BlockDescription p:last-of-type {
+    font-size: 20px;
+}
+.BlockDescription > button:last-of-type {
+    align-self: flex-end;
+    margin-top: auto;
+    width: 196px;
+    height: 44px;
+}
+
+ProfileSettingsBlock {
+
 }
